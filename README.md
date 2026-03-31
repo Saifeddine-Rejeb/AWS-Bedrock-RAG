@@ -66,11 +66,11 @@ The system is split into two Terraform stacks and a Python application layer:
 
 ## Architecture
 
-![Architecture Diagram](Screenshots/architecture_diagram.png)
+![Architecture Diagram](screenshots/architecture_diagram.png)
 
 ## Application Interface
 
-![Chat Application](Screenshots/app_interface.png)
+![Chat Application](screenshots/app_interface.png)
 
 ## AWS Services Used
 
@@ -104,7 +104,7 @@ The system is split into two Terraform stacks and a Python application layer:
 |   |-- aurora_sql.sql
 |   `-- upload_s3.py
 |-- spec-sheets/
-`-- Screenshots/
+`-- screenshots/
 ```
 
 ## Prerequisites
